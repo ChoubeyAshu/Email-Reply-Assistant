@@ -1,0 +1,13 @@
+/* Dark background for the entire app */
+body {
+  background-color: #b2a8b2; /* soft grey background */
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.App {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
